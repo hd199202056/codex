@@ -5,3 +5,7 @@
 ![一只骑自行车的鹈鹕](pelican.svg)
 
 在浏览器里直接打开 `pelican.svg` 即可查看。
+
+## 动图版
+
+[打开 pelican-animated.svg](pelican-animated.svg)。车轮会转、围巾会飘，路面标线会移动。如果 GitHub 的文件预览不动，请下载 SVG，用浏览器直接打开。
