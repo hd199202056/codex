@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="title desc">
+<title id="title">鹈鹕骑车 · Pelican on a bicycle</title>
+<desc id="desc">一只系着红围巾的白鹈鹕，骑着青绿色自行车沿海前行。车轮不停转动，围巾随风摆动，路面标线向后移动。</desc>
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#f4cda6"/><stop offset="1" stop-color="#fff4d8"/></linearGradient>
+ <g id="wheel" fill="none" stroke-linecap="round">
+  <circle r="61" fill="#fff4d8" fill-opacity=".35" stroke="#243744" stroke-width="8"/>
+  <circle r="53" stroke="#f8f0d7" stroke-width="2"/>
+  <path d="M0-51V51M-51 0H51M-36-36l72 72m0-72-72 72" stroke="#54777a" opacity=".75" stroke-width="2"/>
+  <circle r="6" fill="#243744"/>
+ </g>
+</defs>
+<rect width="800" height="600" rx="32" fill="url(#sky)"/>
+<circle cx="640" cy="168" r="82" fill="#ed9a63"/>
+<path d="M0 319q118-34 228 4t198-3 207-1 167-22v165H0Z" fill="#91bab4"/>
+<path d="M0 367q122 18 238-4t214 5 348-8v110H0Z" fill="#6ea49e"/>
+<path d="M85 367h54m-24 10h84m397 7h108m-75 11h39M28 407h61m637 15h43" fill="none" stroke="#d8e4ce" stroke-width="3" stroke-linecap="round"/>
+<path d="M0 457q214-10 396 0t404-3v114q0 32-32 32H32Q0 600 0 568Z" fill="#dfb583"/>
+<path d="M0 538h800" stroke="#fff1c9" stroke-width="3" stroke-dasharray="35 22" opacity=".7">
+ <animate attributeName="stroke-dashoffset" from="0" to="57" dur=".28s" repeatCount="indefinite"/>
+</path>
+<ellipse cx="401" cy="515" rx="224" ry="11" fill="#485049" opacity=".17"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+ <g transform="translate(233 449)">
+  <g>
+    <use href="#wheel"/>
+    <path d="M-7-53A53 53 0 0 1 11-52" stroke="#e9a65b" stroke-width="4"/>
+    <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="1.12s" repeatCount="indefinite"/>
+  </g>
+ </g>
+ <g transform="translate(554 449)">
+  <g>
+    <use href="#wheel"/>
+    <path d="M-7-53A53 53 0 0 1 11-52" stroke="#e9a65b" stroke-width="4"/>
+    <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="1.12s" repeatCount="indefinite"/>
+  </g>
+ </g>
+ <path d="M233 449l75-110 68 110H233l129-87 154-7-140 94M554 449l-41-106-8-33 39-16" stroke="#185e61" stroke-width="10"/>
+ <path d="M309 337l8-19m-24 0h47m196-23 24-7" stroke="#243744" stroke-width="9"/>
+ <path d="M233 439l142-2m-142 22 142 2" stroke="#243744" stroke-width="3"/>
+ <circle cx="376" cy="449" r="15" stroke="#243744" stroke-width="4"/>
+ <path d="m376 449 24 21h19" stroke="#243744" stroke-width="6"/>
+ <path d="M340 328q26 16 42 51l-11 26h-22" stroke="#b96542" stroke-width="8"/>
+</g>
+<g stroke="#243744" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M395 240q-24-1-57-17-54-23-96 29-24 29-61 22 58 77 161 43 69-22 86-96l8-27q24 3 38-16 11-17-3-35-11-17-36-16-32-1-42 24-8 16-6 34z" fill="#fff8e4"/>
+ <path d="M294 251q-28 2-72 34 40 27 90 10l43-28q-30-20-61-16z" fill="#e3d8c3"/>
+ <path d="M449 167q39-13 116 8l36 11q-69 3-93 29-40 17-59-48z" fill="#e9a65b"/>
+ <path d="M449 167q60 3 152 19-70 6-148-5" fill="#f4c47a"/>
+ <circle cx="455" cy="156" r="4" fill="#243744" stroke="none"/>
+ <path d="M389 210q-32-3-77-26 22 34 63 48-56-3-78 3 42 12 100 6z" fill="#bc514b">
+  <animateTransform attributeName="transform" type="rotate" values="-5 392 221;6 392 221;-2 392 221;-5 392 221" keyTimes="0;.44;.72;1" dur=".78s" repeatCount="indefinite"/>
+ </path>
+ <path d="M392 203q19 8 40 1l-6 19q-20 7-37-4z" fill="#d96355"/>
+ <path d="M377 280q25 4 47 19l43 17q29-3 63-21" fill="none"/>
+ <path d="M342 324q42 29 57 59l-11 56 27 27m-23 4 26-1" fill="none" stroke="#b96542" stroke-width="9"/>
+</g>
+<g fill="none" stroke="#425b60" stroke-width="3" stroke-linecap="round"><path d="M147 133q14-12 27 0 13-12 27 0"/><path d="M210 112q10-8 20 1 10-9 19-1"/></g>
+</svg>
